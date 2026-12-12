@@ -51,6 +51,25 @@ npm run dev
 - ควรล็อกโฟลเดอร์ที่มีแต่สลิป ทุกรูปในโฟลเดอร์จะถูกส่งให้ Typhoon อ่าน
 - บนมือถือ เว็บล็อกโฟลเดอร์ไม่ได้: ให้ตั้ง OneDrive หรือ Google Drive ซิงก์อัลบั้มสลิปขึ้นมาที่คอม แล้วล็อกโฟลเดอร์นั้นแทน
 
+## Deploy บน Cloudflare Workers
+
+Cloudflare เสิร์ฟหน้าเว็บจาก `dist` และ `worker/index.ts` ส่งต่อ `/typhoon/v1` ไปที่ Typhoon (ตั้งค่าใน `wrangler.jsonc`)
+
+**จาก GitHub (deploy เองทุกครั้งที่ push)**
+
+1. ใน Cloudflare dashboard ไปที่ Workers & Pages → Create → เชื่อม repo นี้
+2. Build command: `npm run build` / Deploy command: `npx wrangler deploy`
+3. ชื่อ Worker ต้องเป็น `tantawan-save` ให้ตรงกับ `wrangler.jsonc`
+
+**จากเครื่องนี้**
+
+```bash
+npx wrangler login
+npm run deploy
+```
+
+ไม่ต้องใส่ `TYPHOON_API_KEY` ใน Cloudflare ผู้ใช้แต่ละคนกรอก key ของตัวเองใน **อื่นๆ → ตั้งค่า Typhoon**
+
 ## Deploy บน Coolify
 
 1. push โปรเจกต์นี้ขึ้น Git (GitHub/GitLab)

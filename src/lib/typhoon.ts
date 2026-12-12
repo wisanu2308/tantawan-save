@@ -56,6 +56,14 @@ const fakeDelay = () => new Promise((r) => setTimeout(r, 900))
 export async function listModels(s: Settings): Promise<string[]> {
   if (PREVIEW) return [s.ocrModel, s.textModel]
   const j = await call(s, '/models')
+  // /models ตอบได้แม้ key ผิด จึงต้องเรียกแชตสั้นๆ เพื่อตรวจ key จริง
+  try {
+    await call(s, '/chat/completions', { model: s.textModel, messages: [{ role: 'user', content: 'hi' }], max_tokens: 1 })
+  } catch (e) {
+    // error อื่น เช่น ชื่อโมเดลผิด ให้ไปแสดงในรายการโมเดลแทน
+    const status = (e as TyphoonError).status
+    if (!status || status === 401 || status === 403) throw e
+  }
   // Typhoon ตอบเป็น array ตรงๆ ส่วน API แบบ OpenAI ห่อไว้ใน data
   return (Array.isArray(j) ? j : (j?.data ?? [])).map((m: any) => String(m.id)).sort()
 }
