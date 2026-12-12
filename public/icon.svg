@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect width="256" height="256" rx="60" fill="#fff0b3"/>
+<g transform="translate(128 128)">
+<g fill="#ffdd66"><ellipse cy="-62" rx="20" ry="40"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(60)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(120)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(180)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(240)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(300)"/></g>
+<g fill="#ffcf33"><ellipse cy="-62" rx="20" ry="40" transform="rotate(30)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(90)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(150)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(210)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(270)"/><ellipse cy="-62" rx="20" ry="40" transform="rotate(330)"/></g>
+<circle r="44" fill="#6e4512"/>
+<text y="18" font-size="52" text-anchor="middle" fill="#ffe7a3" font-family="sans-serif" font-weight="700">฿</text>
+</g></svg>

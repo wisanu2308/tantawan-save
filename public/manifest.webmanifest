@@ -1,0 +1,15 @@
+{
+  "name": "กระปุกสลิป",
+  "short_name": "กระปุกสลิป",
+  "description": "อ่านสลิปโอนเงินแล้วสรุปรายจ่ายรายเดือน",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffbe8",
+  "theme_color": "#fffbe8",
+  "lang": "th",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
